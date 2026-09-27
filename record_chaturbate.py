@@ -17,7 +17,7 @@ STATUS_INTERVAL = 1  # как часто обновлять строку ста�
 # Ручная подстройка синхронизации, секунды.
 # Звук идёт РАНЬШЕ видео -> положительное (например 0.5)
 # Звук идёт ПОЗЖЕ видео  -> отрицательное (например -0.5)
-AUDIO_OFFSET = 0.0
+AUDIO_OFFSET = 1.0
 IGNORE_PATTERNS = (  # безвредные сообщения ffmpeg
     "Found duplicated MOOV Atom",
     "Last message repeated",
