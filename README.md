@@ -13,7 +13,7 @@
 ## Требования
 
 - Python 3.x
-- Библиотека `requests`: `pip install requests`
+- Зависимости Python из `requirements.txt`
 - FFmpeg: Установите FFmpeg и добавьте в PATH (скачать с https://ffmpeg.org/)
 
 ### Установка FFmpeg на Windows
@@ -33,7 +33,7 @@
 ## Установка
 
 1. Клонируйте или скачайте репозиторий.
-2. Установите зависимости: `pip install requests`
+2. Установите зависимости: `py -m pip install -r requirements.txt`
 3. Убедитесь, что FFmpeg установлен и доступен в командной строке.
 
 ## Использование
@@ -41,7 +41,7 @@
 Запустите скрипт с именем комнаты в качестве аргумента:
 
 ```
-python record_chaturbate.py <room_slug>
+py record_chaturbate.py <room_slug>
 ```
 
 Пример:
